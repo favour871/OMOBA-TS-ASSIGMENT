@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Omoba Cars Logo</title>
+  <desc id="desc">Omoba Cars wordmark beside a circular automotive emblem.</desc>
+  <rect width="900" height="220" fill="#f8f5ed"/>
+
+  <g transform="translate(110 110)">
+    <circle cx="0" cy="0" r="92" fill="#07182f"/>
+    <circle cx="0" cy="0" r="82" fill="none" stroke="#d4a52f" stroke-width="3"/>
+
+    <path d="M-56 34 C-34 28 -18 16 0 0 C18 16 34 28 56 34"
+          fill="none" stroke="#f8f5ed" stroke-width="10" stroke-linecap="round"/>
+    <path d="M0 10 V40" fill="none" stroke="#d4a52f" stroke-width="5"/>
+    <path d="M-9 31 L0 43 L9 31" fill="none" stroke="#d4a52f" stroke-width="5"
+          stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M-55 -12
+             C-52 -24 -44 -32 -31 -36
+             L-16 -40
+             C-12 -52 0 -61 16 -61
+             C30 -61 42 -52 45 -40
+             L52 -37
+             C59 -34 64 -27 64 -19
+             L64 -10
+             C64 -6 60 -3 55 -3
+             L47 -3
+             C43 -14 33 -20 21 -20
+             C9 -20 -1 -14 -5 -3
+             L-29 -3
+             C-33 -14 -43 -20 -55 -20
+             C-64 -20 -72 -14 -75 -3
+             L-79 -3
+             C-79 -7 -77 -10 -72 -12 Z"
+          fill="#f8f5ed"/>
+
+    <path d="M-7 -38 C-4 -48 5 -54 16 -54 C27 -54 35 -48 38 -38 Z"
+          fill="#07182f"/>
+    <circle cx="21" cy="-5" r="11" fill="#07182f"/>
+    <circle cx="21" cy="-5" r="5" fill="#d4a52f"/>
+    <circle cx="-55" cy="-5" r="11" fill="#07182f"/>
+    <circle cx="-55" cy="-5" r="5" fill="#d4a52f"/>
+  </g>
+
+  <g transform="translate(230 108)">
+    <text x="0" y="12" fill="#07182f"
+          font-family="Georgia, 'Times New Roman', serif"
+          font-size="82" font-weight="700" letter-spacing="2">
+      <tspan fill="#d4a52f" font-style="italic">O</tspan><tspan>MOBA CARS</tspan>
+    </text>
+    <line x1="118" y1="55" x2="158" y2="55" stroke="#d4a52f" stroke-width="3"/>
+    <text x="174" y="62" fill="#07182f"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="22" font-weight="700" letter-spacing="12">MOTORS</text>
+    <line x1="470" y1="55" x2="510" y2="55" stroke="#d4a52f" stroke-width="3"/>
+  </g>
+</svg>
