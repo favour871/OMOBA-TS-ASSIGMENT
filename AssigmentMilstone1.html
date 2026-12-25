@@ -1,81 +1,247 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Omoba Cars</title>
   </head>
   <body>
-   <header>
-    <img src="omoba-cars-logo.svg" alt="Omoba Cars Logo" width="200" height="100">
-    <hr>
-   </header>
-    <main>
-      <h1>
-       <p>
-        <font face="Arial, Helvetica, sans-serif" color="#1a2d4f" size="5">
-          Explore Our Cars And Their<br>
-          Prices Through Data
-        </font>
-     </p>
-    </h1>
-    <p>
-      <font face="Arial, Helvetica, sans-serif" color="#8b96a8" size="2">
-        Discover the latest models and competitive<br>
-        prices. Compare every car by performance,<br>
-        specifications and affordability.
-      </font>
-    </p>
-    <p> <a href="assigmenttable.html">Explore Data</a></p>
-    <p> <a href="assignmentform.html">Contact Us</a></p>
-    <hr>
-    <h6>
-     <p>
-      <font face="Arial, Helvetica, sans-serif" color="#1a2d4f" size="4">
-        Our Showrooms Are Worldwide
-      </font>
-     </p>
-    </h6>
-     <p>
-      <font face="Arial, Helvetica, sans-serif" color="#1a2d4f" size="2">
-        Our Showrooms are located in major cities around the world.So any <br>
-        where you are, we have a <strong>showroom</strong> for you.<br>
-      </font>
-    <figure>
-      <video width="400" height="300" autoplay muted loop>
-        <source src="earthlocation.mp4" type="video/mp4">
-        <p>Video not supported. <a href='earthlocation.mp4'>Download</a></p>
-      </video>
-    </figure>
-    </p>
-    <hr>
-    <h6>
-     <p>
-      <font face="Arial, Helvetica, sans-serif" color="#1a2d4f" size="4">
-        Our Cars Are Affordable
-      </font>
-     </p>
-     <font face="Arial, Helvetica, sans-serif" color="#1a2d4f" size="2">
-        Our Cars are designed to be affordable without compromising <br>
-         on quality or performance.<br> 
-      </font>
-      <figure>
-        <img src="image car.jpeg" alt="Side View of Cars" width="300" height="200" loading="lazy" title="Cars">
-        <figcaption><font face="Arial, Helvetica, sans-serif" color="#1a2d4f" size="2">Mercedes Benz(AMG)</figcaption>
-      </figure>
+    <header class="site-header">
+      <img src="omoba-cars-logo.svg" alt="Omoba Cars Logo" width="200" height="100">
+    </header>
+
+    <main class="main-content">
+      <section class="hero" id="hero">
+        <h1>Explore Our Cars And Their Prices Through Data</h1>
+        <p>
+          Discover the latest models and competitive prices.
+          Compare every car by performance, specifications and affordability.
+        </p>
+        <p>
+          <a href="#table-section">Explore Data</a>
+          <a href="#contact-form">Contact Us</a>
+        </p>
+      </section>
+
       <hr>
-      <h6><font face="Arial, Helvetica, sans-serif" color="#1a2d4f" size="4">About Omoba Cars</font></h6>
-      <ul>
-        <li>Our Showroom Locations</li>
-        <li>Our Gallery</li>
-        <li>Blog</li>
-      </ul>
+
+      <section class="showrooms" id="showrooms">
+        <h2>Our Showrooms Are Worldwide</h2>
+        <p>
+          Our showrooms are located in major cities around the world.
+          Wherever you are, we have a <strong>showroom</strong> for you.
+        </p>
+        <figure>
+          <video width="400" height="300" autoplay muted loop>
+            <source src="earthlocation.mp4" type="video/mp4">
+            Video not supported.
+            <a href="earthlocation.mp4">Download the worldwide locations video</a>
+          </video>
+        </figure>
+      </section>
+
+      <hr>
+
+      <section class="affordable-cars" id="affordable-cars">
+        <h2>Our Cars Are Affordable</h2>
+        <p>
+          Our cars are designed to be affordable without compromising
+          on quality or performance.
+        </p>
+        <figure>
+          <img src="image car.jpeg" alt="Luxury vehicle in profile" width="300" height="200" loading="lazy" title="Cars">
+          <figcaption>Mercedes-Benz AMG, a blend of luxury and performance</figcaption>
+        </figure>
+      </section>
+
+      <hr>
+
+      <section class="about" id="about">
+        <h2>About Omoba Cars</h2>
+        <p>
+          Discover more about our showrooms, vehicle gallery and motoring insights.
+        </p>
+      </section>
+
+      <hr>
+
+      <section class="vehicle-table" id="table-section">
+        <h2>Explore Vehicle Data</h2>
+        <table border="1">
+          <caption>Omoba Cars Vehicle Listings (indicative prices)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Vehicle group</th>
+              <th scope="col">Category</th>
+              <th scope="col">Make and model</th>
+              <th scope="col">Year</th>
+              <th scope="col">Condition</th>
+              <th scope="col">Price (NGN)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="rowgroup" rowspan="4">Luxury Cars</th>
+              <th scope="row" rowspan="2">Executive Sedans</th>
+              <th scope="row">Mercedes-Benz S-Class</th>
+              <td>2025</td>
+              <td>New</td>
+              <td>₦280,000,000</td>
+            </tr>
+            <tr>
+              <th scope="row">BMW 7 Series</th>
+              <td>2025</td>
+              <td>New</td>
+              <td>₦250,000,000</td>
+            </tr>
+            <tr>
+              <th scope="row" rowspan="2">Grand Tourers</th>
+              <th scope="row">Bentley Continental GT</th>
+              <td>2025</td>
+              <td>New</td>
+              <td>₦600,000,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Porsche Panamera</th>
+              <td>2025</td>
+              <td>New</td>
+              <td>₦320,000,000</td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr>
+              <th scope="rowgroup" rowspan="4">Luxury SUVs</th>
+              <th scope="row" rowspan="2">Ultra-Luxury SUVs</th>
+              <th scope="row">Rolls-Royce Cullinan</th>
+              <td>2025</td>
+              <td>New</td>
+              <td>₦1,500,000,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Bentley Bentayga</th>
+              <td>2025</td>
+              <td>New</td>
+              <td>₦750,000,000</td>
+            </tr>
+            <tr>
+              <th scope="row" rowspan="2">Premium SUVs</th>
+              <th scope="row">Range Rover SV</th>
+              <td>2025</td>
+              <td>New</td>
+              <td>₦950,000,000</td>
+            </tr>
+            <tr>
+              <th scope="row">Mercedes-Maybach GLS 600</th>
+              <td>2025</td>
+              <td>New</td>
+              <td>₦720,000,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr>
+
+      <section class="contact" id="contact-form">
+        <h2>Contact Omoba Cars</h2>
+        <p>Send us an enquiry and our team will get back to you.</p>
+
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Your contact details</legend>
+
+            <p>
+              <label for="full-name">Full name:</label>
+              <input type="text" id="full-name" name="full-name" minlength="10" maxlength="20" required>
+            </p>
+
+            <p>
+              <label for="phone">Phone number:</label>
+              <input type="tel" id="phone" name="phone" inputmode="numeric" maxlength="11" required>
+            </p>
+
+            <p>
+              <label for="email">Email address:</label>
+              <input type="email" id="email" name="email" required>
+            </p>
+          </fieldset>
+
+          <hr>
+
+          <fieldset>
+            <legend>Your enquiry</legend>
+
+            <p>
+              <label for="city">City / area:</label>
+              <select id="city" name="city" required>
+                <option value="">Select a Lagos area</option>
+                <option value="ikeja">Ikeja</option>
+                <option value="lekki">Lekki</option>
+                <option value="ajah">Ajah</option>
+                <option value="ikoyi">Ikoyi</option>
+                <option value="victoria-island">Victoria Island</option>
+                <option value="surulere">Surulere</option>
+                <option value="yaba">Yaba</option>
+                <option value="festac">Festac Town</option>
+                <option value="apapa">Apapa</option>
+                <option value="oshodi">Oshodi</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="message">How can we help?</label>
+              <textarea id="message" name="message" maxlength="100" required></textarea>
+            </p>
+          </fieldset>
+
+          <hr>
+
+          <fieldset>
+            <legend>How should we contact you?</legend>
+            <p>
+              <input type="radio" id="contact-phone" name="contact-method" value="phone" required>
+              <label for="contact-phone">Phone</label>
+            </p>
+            <p>
+              <input type="radio" id="contact-email" name="contact-method" value="email" required>
+              <label for="contact-email">Email</label>
+            </p>
+            <p>
+              <input type="radio" id="contact-both" name="contact-method" value="both" required>
+              <label for="contact-both">Both</label>
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>How did you hear about us?</legend>
+            <p>
+              <input type="checkbox" id="source-friend" name="referral-source" value="friend" required>
+              <label for="source-friend">Friend</label>
+            </p>
+            <p>
+              <input type="checkbox" id="source-search" name="referral-source" value="google-search">
+              <label for="source-search">Google Search</label>
+            </p>
+            <p>
+              <input type="checkbox" id="source-other" name="referral-source" value="other">
+              <label for="source-other">Others</label>
+            </p>
+          </fieldset>
+
+          <p><button type="submit">Send enquiry</button></p>
+        </form>
+      </section>
     </main>
-    <footer>
-      <p>
-        <font face="Arial, Helvetica, sans-serif" color="#1a2d4f" size="2">
-          &copy; 2026 Omoba Cars. All rights reserved.<br>
-          Design by Omoba<br>
-        </font>
-      </p>
+
+    <footer class="site-footer">
+      <nav class="footer-links" aria-label="Footer links">
+        <ul>
+          <li><a href="#">Our Showroom Locations</a></li>
+          <li><a href="#">Our Gallery</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Omoba Cars. All rights reserved.<br>Design by Omoba</p>
     </footer>
   </body>
 </html>
